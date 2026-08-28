@@ -1,4 +1,4 @@
-# Alex Rivera — Portfolio Starter ("Canopy" design system)
+# Portfolio Starter ("Canopy" design system)
 
 A hand-written, no-build-step portfolio: plain HTML, CSS and vanilla JS.
 No framework to outgrow, no bundler to configure — open the files, edit
