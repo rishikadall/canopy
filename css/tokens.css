@@ -1,0 +1,118 @@
+/* ==========================================================================
+   TOKENS.CSS
+   The single source of truth. Every colour, size, space, radius and easing
+   used on this site comes from here. One accent (firefly gold), one
+   neutral ramp (jungle night), one motion curve. Change the site by
+   changing this file — nothing else should hold a raw hex value.
+   ========================================================================== */
+
+:root {
+  /* ---------- color: neutral ramp (jungle night) ---------- */
+  --ink: #0a130d;              /* page background */
+  --canopy: #101b14;           /* card / section surface */
+  --canopy-2: #17251a;         /* elevated / hovered surface */
+  --hairline: rgba(228, 234, 225, 0.1);
+  --hairline-strong: rgba(228, 234, 225, 0.2);
+
+  /* ---------- color: text ---------- */
+  --mist: #e4eae1;             /* primary text — ~15:1 on --ink */
+  --mist-dim: #9baa9f;         /* secondary text — ~6.8:1 on --ink */
+  --mist-faint: #6c7a70;       /* tertiary / disabled — decorative only */
+
+  /* ---------- color: the one accent, and its tints ---------- */
+  --firefly: #e7b750;          /* accent — ~9.5:1 on --ink, safe for text */
+  --firefly-strong: #f4cc70;   /* hover state */
+  --firefly-soft: rgba(231, 183, 80, 0.14);   /* accent-tinted fill */
+  --firefly-line: rgba(231, 183, 80, 0.35);   /* accent-tinted border */
+  --firefly-glow: rgba(231, 183, 80, 0.55);   /* glow / shadow */
+  --ember: #f5ead0;            /* firefly's hot core — sparing use only */
+  --ink-on-accent: #17130a;    /* fixed dark text/icon colour for anything sitting on the accent fill, in either theme */
+
+  /* ambient background wash — very low-opacity, sitewide, theme-aware */
+  --ambient-1: rgba(231, 183, 80, 0.05);
+  --ambient-2: rgba(90, 122, 92, 0.07);
+
+  /* ---------- type ---------- */
+  --font-display: "Fraunces", "Iowan Old Style", ui-serif, Georgia, serif;
+  --font-body: "General Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, "SF Mono", monospace;
+
+  --fs-eyebrow: 0.75rem;
+  --fs-small: 0.875rem;
+  --fs-body: 1rem;
+  --fs-lead: 1.25rem;
+  --fs-h4: 1.5rem;
+  --fs-h3: clamp(1.5rem, 2.4vw, 2rem);
+  --fs-h2: clamp(2.25rem, 4.5vw, 3.25rem);
+  --fs-h1: clamp(2.75rem, 6.8vw, 5.25rem);
+  --fs-giant: clamp(3.25rem, 9vw, 7.5rem);
+
+  --lh-tight: 1.05;
+  --lh-snug: 1.25;
+  --lh-body: 1.6;
+
+  --tr-eyebrow: 0.14em; /* letter-spacing for uppercase labels */
+
+  /* ---------- space: 8pt scale ---------- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 16px;
+  --sp-4: 24px;
+  --sp-5: 32px;
+  --sp-6: 48px;
+  --sp-7: 64px;
+  --sp-8: 96px;
+  --sp-9: 128px;
+
+  /* ---------- radius: one ladder ---------- */
+  --r-1: 8px;
+  --r-2: 14px;
+  --r-3: 22px;
+  --r-4: 32px;
+  --r-full: 999px;
+
+  /* ---------- motion: one ease ---------- */
+  --ease: cubic-bezier(0.19, 1, 0.22, 1);
+  --dur-fast: 180ms;
+  --dur-med: 420ms;
+  --dur-slow: 900ms;
+
+  /* ---------- elevation ---------- */
+  --shadow-card: 0 24px 60px -20px rgba(0, 0, 0, 0.55);
+  --shadow-glow: 0 0 48px var(--firefly-glow);
+
+  /* ---------- layout ---------- */
+  --max-w: 1220px;
+  --gutter: clamp(20px, 5vw, 64px);
+}
+
+/* ==========================================================================
+   DAY THEME — same shape, warm daylight-through-canopy palette.
+   Toggled by main.js setting data-theme="day" on <html>. Every component
+   is built from these variable names, so nothing outside this block
+   needs to know a day mode exists.
+   ========================================================================== */
+:root[data-theme="day"] {
+  --ink: #f4f1e2;
+  --canopy: #ece6cd;
+  --canopy-2: #e2dab8;
+  --hairline: rgba(23, 32, 20, 0.12);
+  --hairline-strong: rgba(23, 32, 20, 0.22);
+
+  --mist: #17201a;
+  --mist-dim: #4c5a49;
+  --mist-faint: #798870;
+
+  --firefly: #a9781f;          /* deepened gold — keeps ~7:1 contrast as text on the light sky */
+  --firefly-strong: #8f6417;
+  --firefly-soft: rgba(169, 120, 31, 0.12);
+  --firefly-line: rgba(169, 120, 31, 0.3);
+  --firefly-glow: rgba(169, 120, 31, 0.35);
+  --ember: #f4f1e2;
+
+  --ambient-1: rgba(169, 120, 31, 0.06);
+  --ambient-2: rgba(90, 122, 92, 0.08);
+
+  --shadow-card: 0 24px 60px -24px rgba(23, 32, 20, 0.18);
+}
+
