@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sunoma — Case Study — Rishika Dall</title>
+<meta name="description" content="How a unified design system cut onboarding time in half for Sunoma, a SaaS dashboard product." />
+<meta name="color-scheme" content="dark light" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;650;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="../css/tokens.css" />
+<link rel="stylesheet" href="../css/style.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2232%22 fill=%22%238C7FF5%22/><text x=%2232%22 y=%2241%22 font-family=%22Arial,Helvetica,sans-serif%22 font-size=%2222%22 font-weight=%22700%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>RD</text></svg>" />
+
+<script>
+  (function () {
+    try {
+      var saved = localStorage.getItem("console-theme");
+      if (saved === "light") document.documentElement.setAttribute("data-theme", "light");
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" data-site-header>
+  <div class="wrap nav">
+    <a class="brand" href="../index.html#top">
+      <span class="brand-mark" aria-hidden="true">RD</span>
+      <span class="brand-name">Rishika Dall</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Primary">
+      <a href="../index.html#work">Case Studies</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Connect</a>
+    </nav>
+
+    <div class="nav-controls">
+      <label class="theme-switch">
+        <input type="checkbox" data-theme-switch aria-label="Switch between dark and light mode" />
+        <span class="switch-track" aria-hidden="true">
+          <svg viewBox="0 0 20 20" fill="none"><path d="M17 11.5A7.5 7.5 0 018.5 3 7.5 7.5 0 1017 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <svg viewBox="0 0 20 20" fill="none"><circle cx="10" cy="10" r="3.6" stroke="currentColor" stroke-width="1.6"/><path d="M10 1.8V3.6M10 16.4V18.2M18.2 10H16.4M3.6 10H1.8M15.8 4.2L14.5 5.5M5.5 14.5L4.2 15.8M15.8 15.8L14.5 14.5M5.5 5.5L4.2 4.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <span class="switch-thumb"></span>
+        </span>
+      </label>
+
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M2 5H18M2 10H18M2 15H18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <nav id="mobile-nav" class="mobile-nav wrap" data-mobile-nav aria-label="Mobile">
+    <a href="../index.html#work">Case Studies</a>
+    <a href="../index.html#about">About</a>
+    <a href="../index.html#contact">Connect</a>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="case-hero wrap">
+    <a class="back-link" href="../index.html#work">
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M8.5 2.5L3.5 7L8.5 11.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Back to work
+    </a>
+
+    <span class="case-client">Sunoma — SaaS Dashboard</span>
+    <h1 style="margin-top: var(--sp-3);">Turning a scattered dashboard into one clear system</h1>
+    <p class="case-desc">
+      Sunoma's three products had grown three different visual languages.
+      We built one design system, rebuilt the core dashboard on top of it,
+      and cut new-user onboarding time in half.
+    </p>
+
+    <dl class="case-meta">
+      <div><dt>Role</dt><dd>Product design, design system, front-end</dd></div>
+      <div><dt>Timeline</dt><dd>10 weeks</dd></div>
+      <div><dt>Team</dt><dd>Me, 2 engineers, 1 PM</dd></div>
+      <div><dt>Platform</dt><dd>Web app</dd></div>
+    </dl>
+
+    <div class="case-hero-image" aria-hidden="true">
+      <span class="media-placeholder">1600×900 hero image — replace this div with an &lt;img&gt;</span>
+    </div>
+  </section>
+
+  <section class="case-content wrap">
+    <nav class="toc" aria-label="On this page">
+      <a href="#problem">Problem</a>
+      <a href="#approach">Approach</a>
+      <a href="#solution">Solution</a>
+      <a href="#results">Results</a>
+    </nav>
+
+    <div class="case-sections">
+
+      <div class="case-section" id="problem" data-reveal>
+        <span class="eyebrow">01 — Problem</span>
+        <h2 style="margin-top: var(--sp-3);">Three products, three design languages</h2>
+        <p>Sunoma had grown fast by shipping fast — which meant every product team had quietly built its own buttons, spacing and colour choices. New users bounced between products that didn't feel related, and every new feature meant re-solving problems that had already been solved twice before.</p>
+        <p>Replace this paragraph with your real project narrative — what was broken, who it affected, and how you know.</p>
+      </div>
+
+      <div class="case-section" id="approach" data-reveal>
+        <span class="eyebrow">02 — Approach</span>
+        <h2 style="margin-top: var(--sp-3);">Audit first, then build the system, then the screens</h2>
+        <p>We started with a full UI audit across all three products, cataloguing every colour, spacing value and component variant in use. That audit became the brief for a token-based design system — one accent, one neutral ramp, one spacing scale — built in Figma and shipped as code alongside it.</p>
+        <div class="case-gallery">
+          <div class="media-placeholder-box">Process image — audit board</div>
+          <div class="media-placeholder-box">Process image — token system</div>
+        </div>
+      </div>
+
+      <div class="case-section" id="solution" data-reveal>
+        <span class="eyebrow">03 — Solution</span>
+        <h2 style="margin-top: var(--sp-3);">A dashboard that finally feels like one product</h2>
+        <p>The rebuilt dashboard uses the new system end to end — from the density of the data tables to the motion on a hover state. Every screen after this one was faster to design and faster to build, because the decisions were already made once, correctly.</p>
+        <div class="case-gallery">
+          <div class="media-placeholder-box">Final UI — dashboard overview</div>
+          <div class="media-placeholder-box">Final UI — settings flow</div>
+        </div>
+      </div>
+
+      <div class="case-section" id="results" data-reveal>
+        <span class="eyebrow">04 — Results</span>
+        <h2 style="margin-top: var(--sp-3);">What changed</h2>
+        <p>Numbers below are placeholders — swap in your real, measured outcomes.</p>
+        <div class="result-grid">
+          <div class="result-card"><div class="result-num">−48%</div><div class="result-label">Time to first value for new users</div></div>
+          <div class="result-card"><div class="result-num">+31%</div><div class="result-label">Weekly active use across products</div></div>
+          <div class="result-card"><div class="result-num">3→1</div><div class="result-label">Design languages, unified</div></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="next-project wrap">
+    <span class="eyebrow">Next project</span>
+    <h2>A checkout flow rebuilt around trust</h2>
+    <a class="btn" href="case-study-template.html">View Krem case study</a>
+  </section>
+
+</main>
+
+<footer class="site-footer wrap">
+  <div class="footer-row">
+    <span><span data-year>2026</span> © Rishika Dall</span>
+    <a class="say-hello" href="mailto:hello@rishikadall.design">Say hello →</a>
+  </div>
+</footer>
+
+<script src="../js/main.js"></script>
+</body>
+</html>
